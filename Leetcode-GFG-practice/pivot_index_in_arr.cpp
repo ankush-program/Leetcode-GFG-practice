@@ -1,3 +1,7 @@
+/*
+This problem finds the pivot index,ie., having left_sum = rigth_sum in an array.
+if left_sum != rigth_sum, then return -1
+*/
 #include <iostream>
 #include <vector>
 
